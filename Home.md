@@ -1,0 +1,1 @@
+Welcome to the slick2dSoloGames wiki!  This is a repository that will store all of the code for my slick2d games.  I hope you enjoy!
